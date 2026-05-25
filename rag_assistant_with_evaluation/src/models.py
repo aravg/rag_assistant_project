@@ -4,7 +4,7 @@ from config.config import OPENAI_API_KEY
 if OPENAI_API_KEY:
     llm = ChatOpenAI(
         model="gpt-4o-mini",
-        temperature=0.1,
+        temperature=0,
         openai_api_key=OPENAI_API_KEY
     )
 

@@ -11,7 +11,7 @@ def character_splitter(docs: List[Document], chunk_size: int = 500, chunk_overla
     )
     return splitter.split_documents(docs)
 
-def recursive_splitter(docs: List[Document], chunk_size: int = 500, chunk_overlap: int = 50) -> List[Document]:
+def recursive_splitter(docs: List[Document], chunk_size: int = 1000, chunk_overlap: int = 150) -> List[Document]:
     splitter = RecursiveCharacterTextSplitter(
         chunk_size=chunk_size,
         chunk_overlap=chunk_overlap,
