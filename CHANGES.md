@@ -1,6 +1,6 @@
 # RAG Assistant — Enhancement Summary
 
-## Overview
+## Overview's
 
 Four files were modified to improve how the chatbot answers semantic (conceptual, inferential, and multi-part) questions. The changes fall into three categories: **better prompts**, **better chunking**, and **broader retrieval**.
 
